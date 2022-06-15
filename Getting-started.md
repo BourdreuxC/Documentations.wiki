@@ -3,4 +3,12 @@
 This project is a tool designed to help student and teachers that are using teams as their primary communication software. <br>
 Its main goal is to avoid repetitive interaction between a teacher and a student by keeping traces of exchanges.
 
-When asking a question while mentioning the bot, it will look for occurrences of a similar one in it's knowledge base. It some similarities are found then the answer associated will be returned 
+When asking a question while mentioning the bot, it will look for occurrences of a similar one in it's knowledge base. It some similarities are found then the answer associated will be returned.
+
+
+# Installing Educational-teams-bot - Quick Start Guide
+
+In order to install and configure this solution, you will need the following : 
+* Access to an Office365 Tenant (The one for your organization)
+* You must be the owner of the tenant or have admins rights
+* You must have an active Azure Subscription
