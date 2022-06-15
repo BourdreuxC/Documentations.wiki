@@ -12,3 +12,12 @@ This project is separated in 3 different solutions:
 * The first one is the front of the solution that can be integrated [here](https://github.com/BourdreuxC/Educational-bot-front)
 * The second one is the API that will handle most of the logic [here](https://github.com/BourdreuxC/Educational-bot-back)
 * The third one is the bot itself [here](https://github.com/BourdreuxC/Educational-bot-bot)
+
+###  Get started: Quick start/Installation guide
+
+Since this solution is mostly using Azure ressources you will need to have an Account ready. <br>
+If you are unfamiliar with this project we recommend that you follow the Quick Start Guide first.
+
+* Quick Start Guide - Start here if you are unfamiliar with this project
+* Installation Guide - Will describe every prerequisites and provide a step-by-intructions to install the solution.
+
