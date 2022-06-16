@@ -33,5 +33,8 @@ The interface should look like this :
 The first step will be be to select the subscription you want to use for this solution. <br>
 Then select the ressource group you want to use for your applications or create a new one.
 
+If there is no subscription available, try to add a new one through the [portal](https://portal.azure.com/#view/Microsoft_Azure_Billing/CatalogBlade/appId/AddSubscriptionButton)
+<br>
+
 
 
