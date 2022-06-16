@@ -18,7 +18,7 @@ Since this solution is supposed to be used primarily on a Azure environment we c
 
 ## Step 1 - Press the button
 
-You can get started by simply pressing the following button. You will be directed to Azure where you will be asked to authenticate to your tenant. <br>
+You can get started by simply pressing the following button. You will be redirected to Azure where you will be asked to authenticate to your tenant. <br>
 
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FBourdreuxC%2FDocumentations%2Fmain%2Farm_deploy_ressources.json)
