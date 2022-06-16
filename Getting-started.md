@@ -13,7 +13,7 @@ In order to install and configure this solution, you will need the following :
 * You must be the owner of the tenant or have admins rights
 * You must have an active Azure Subscription
 
-Since this solution is supposed to be used primarely on a Azure environement we can use ARM template to deploy every component.
+Since this solution is supposed to be used primarily on a Azure environment we can use ARM template to deploy every component.
 
 
 ## Step 1 - Press the button
