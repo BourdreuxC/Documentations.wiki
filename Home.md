@@ -19,5 +19,5 @@ Since this solution is mostly using Azure resources you will need to have an Acc
 If you are unfamiliar with this project we recommend that you follow the Quick Start Guide first.
 
 * [Quick Start Guide](https://github.com/BourdreuxC/Documentations/wiki/Getting-started) - Start here if you are unfamiliar with this project
-* Installation Guide - Will describe every prerequisites and provide a step-by-instructions to install the solution.
+* [Installation Guide](https://github.com/BourdreuxC/Documentations/wiki/Getting-started#installing-educational-teams-bot---quick-start-guide) - Will describe every prerequisites and provide a step-by-instructions to install the solution.
 
