@@ -15,15 +15,21 @@ In order to install and configure this solution, you will need the following :
 
 Since this solution is supposed to be used primarily on a Azure environment we can use ARM template to deploy every component.
 
+## Step 1 - Fork
 
-## Step 1 - Press the button
+Due to the fact that we dont like you all, you probably dont have any rights on our repositories. But fear not you can always fork our repositories so that you can make changes to the code. <br>
+
+That means that you should fork, it will be usefull in order to change the configurations and add many cool features.
+
+
+## Step 2 - Press the button
 
 You can get started by simply pressing the following button. You will be redirected to Azure where you will be asked to authenticate to your tenant. <br>
 
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FBourdreuxC%2FDocumentations%2Fmain%2Farm_deploy_ressources.json)
 
-## Step 2 - Configure you installation.
+## Step 3 - Configure you installation.
 
 The redirection will bring you to Azure where the ARM template will be loaded and ready to use. <br>
 The interface should look like this :
@@ -38,7 +44,7 @@ If there is no subscription available, try to add a new one through the [portal]
 
 If the ARM template is correct (and it is) each parameter should be self-explained for a better understanding of the configuration you can provide.
 
-## Step 3 - The fun part (not)
+## Step 4 - The fun part (not)
 
 Now that you deployed all ressources you should have 3 major elements that are crutial for the system to work. <br>
 
