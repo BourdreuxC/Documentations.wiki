@@ -12,3 +12,10 @@ In order to install and configure this solution, you will need the following :
 * Access to an Office365 Tenant (The one for your organization)
 * You must be the owner of the tenant or have admins rights
 * You must have an active Azure Subscription
+
+Since this solution is supposed to be used primarely on a Azure environement we can use ARM template to deploy every component.
+
+## Step 1 - Having an Azure tenant availlable
+
+
+
