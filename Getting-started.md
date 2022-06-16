@@ -36,5 +36,11 @@ Then select the ressource group you want to use for your applications or create 
 If there is no subscription available, try to add a new one through the [portal](https://portal.azure.com/#view/Microsoft_Azure_Billing/CatalogBlade/appId/AddSubscriptionButton)
 <br>
 
+If the ARM template is correct (and it is) each parameter should be self-explained for a better understanding of the configuration you can provide.
+
+## Step 3 - The fun part (not)
+
+Now that you deployed all ressources you should have 3 major elements that are crutial for the system to work. <br>
+
 
 
