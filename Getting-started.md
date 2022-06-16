@@ -25,5 +25,13 @@ You can get started by simply pressing the following button. You will be redirec
 
 ## Step 2 - Configure you installation.
 
+The redirection will bring you to Azure where the ARM template will be loaded and ready to use. <br>
+The interface should look like this :
+
+![image](https://user-images.githubusercontent.com/53304520/174060616-f0da69b1-df3c-4deb-86c8-0b23529fc071.png)
+
+The first step will be be to select the subscription you want to use for this solution. <br>
+Then select the ressource group you want to use for your applications or create a new one.
+
 
 
