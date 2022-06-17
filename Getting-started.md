@@ -47,6 +47,9 @@ If the ARM template is correct (and it is) each parameter should be self-explain
 ## Step 4 - The fun part (not)
 
 Now that you deployed all ressources you should have 3 major elements that are crutial for the system to work. <br>
+Each repo has it's own Wiki page that will explain its configurations
+
+ 
 
 
 
