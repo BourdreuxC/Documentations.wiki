@@ -18,7 +18,13 @@ The regular services are unaffected by the unit tests.
 
 # Front end
 
+## Purpose
+
+The front end tests purpose is to test the service part of the features components. They make sure that the methods of the services return the expected data. The front end does not handle business logic so the tests are limited.
+
 ## Structure
 
-## Purpose
+Jasmine is used to test the front end. A mock of the service is used
+![frontest drawio](https://user-images.githubusercontent.com/107246311/175950451-cb02e758-b4c9-4e2a-9511-aadaf5e7ecf2.png)
+
 
