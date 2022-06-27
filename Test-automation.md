@@ -4,7 +4,7 @@
 
 The purpose of the unit-tests present in the back-end is to test the application layer containing the CQRS elements, and thus the business logic.
 
-the CQRS elements containing a single call to the infrastructure layer don't need to be tested as they do not contain business logic. There is a very little amount of business logic in DiiBot, most of it consist in the recovery of related element : for example during the deletion of a tag, the mention of the tag is deleted from the speakers that contain it.
+The CQRS elements containing a single call to the infrastructure layer don't need to be tested as they do not contain business logic. There is a very little amount of business logic in the bot, the most of it consists in the recovery of related element : for example during the deletion of a tag, the mention of the tag is deleted from the speakers that contain it.
 
 ## Structure
 
