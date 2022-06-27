@@ -37,7 +37,7 @@ The interface should look like this :
 ![image](https://user-images.githubusercontent.com/53304520/174060616-f0da69b1-df3c-4deb-86c8-0b23529fc071.png)
 
 The first step will be be to select the subscription you want to use for this solution. <br>
-Then select the ressource group you want to use for your applications or create a new one.
+Then select the resource group you want to use for your applications or create a new one.
 
 If there is no subscription available, try to add a new one through the [portal](https://portal.azure.com/#view/Microsoft_Azure_Billing/CatalogBlade/appId/AddSubscriptionButton)
 <br>
@@ -46,10 +46,16 @@ If the ARM template is correct (and it is) each parameter should be self-explain
 
 ## Step 4 - The fun part (not)
 
-Now that you deployed all ressources you should have 3 major elements that are crutial for the system to work. <br>
-Each repo has it's own Wiki page that will explain its configurations
+Now that you deployed all resources you should have 3 major elements that are crutial for the system to work. <br>
+Each repo has it's own Wiki page that will explain its configurations.
 
- 
+## Step 5 - Configure the bot
+
+## Step 6 - Add the bot to teams
+
+To add a bot on Teams, you must access the [developer portal](https://dev.teams.microsoft.com/apps) and create a new app.<br>
+The first part contains basic information like name, description and company information. In this tab, an Application (client) ID is requested.<br> That corresponds to the ClientID of the bot in [Azure Portal](https://portal.azure.com/).<br>
+The second tab corresponds to the branding of the bot, it will contains its icon and colours for UI components.
 
 
-
+## Step 7 - Interact with the bot
