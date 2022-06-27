@@ -2,8 +2,6 @@
 
 This is a web interface that can be integrated in Microsoft Teams. Its goal is to allow speakers and administrators of an organization to manage the bot and its available resources.
 
-Dashboard is actually not available because it was not one of the main features but it appears in the interface with a "In construction" message.
-
 Being working with a tag system, the bot must have the correct tags to work in an optimal way. Tags help to manage questions and find the most valuable answer or the speakers corresponding to the tag.
 
 Reactions on a message can also be managed in this interface because they are used to define the most valuable answer to a question. Each reaction will have a value that will help the bot in its treatments.
