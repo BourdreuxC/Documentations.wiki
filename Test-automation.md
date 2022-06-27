@@ -24,7 +24,9 @@ The front end tests purpose is to test the service part of the features componen
 
 ## Structure
 
-Jasmine is used to test the front end. A mock of the service is used
+Jasmine is used to test the front end.
+
+While the .ts file use the regular service, a mocked version of the service is implemented and used inside of the component, in the spec.ts file.
 
 ![frontest drawio](https://user-images.githubusercontent.com/107246311/175950451-cb02e758-b4c9-4e2a-9511-aadaf5e7ecf2.png)
 
