@@ -46,16 +46,21 @@ If the ARM template is correct (and it is) each parameter should be self-explain
 
 ## Step 4 - The fun part (not)
 
-Now that you deployed all resources you should have 3 major elements that are crutial for the system to work. <br>
+Now that you deployed all resources you should have 3 major elements that are crucial for the system to work. <br>
 Each repo has it's own Wiki page that will explain its configurations.
 
 ## Step 5 - Configure the bot
 
-## Step 6 - Add the bot to teams
+## Step 6 - Add the bot to Teams
 
-To add a bot on Teams, you must access the [developer portal](https://dev.teams.microsoft.com/apps) and create a new app.<br><br>
-The first part contains basic information like name, description and company information. In this tab, an Application (client) ID is requested.<br> That corresponds to the ClientID of the bot in [Azure Portal](https://portal.azure.com/).<br><br>
-The second tab corresponds to the branding of the bot, it will contains its icon and colours for UI components.
+To add a bot on Teams, you will need a manifest. You can find an example [here](https://github.com/BourdreuxC/Documentations/blob/main/manifest.json).
 
+It will contains basic information like name, company, description, icons, but also tabs and bots configuration. A list of permissions of the bot can also be found. This list will be displayed on the bot on Teams so do not forget one.
+
+The images have to be stored at the same level as the manifest.json file in a folder. Once the manifest is created and all files are present in a folder, create a ZIP archive that will contain all those files.
+
+When the archive is done, go on the [Teams administration panel](https://admin.teams.microsoft.com/policies/manage-apps) and upload a new app. If you search for it after the upload, you will have access to a lot of information that were defined in the manifest. If there are delegated permissions, it will be asked to manage rights of the app registration of the bot.
+
+Once all those steps are done, go on your Teams organization, into the "Applications" tab and you will find the bot. The last step is to add it to the desired teams and you will be able to interact with it.
 
 ## Step 7 - Interact with the bot
