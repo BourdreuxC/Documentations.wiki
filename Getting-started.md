@@ -53,8 +53,8 @@ Each repo has it's own Wiki page that will explain its configurations.
 
 ## Step 6 - Add the bot to teams
 
-To add a bot on Teams, you must access the [developer portal](https://dev.teams.microsoft.com/apps) and create a new app.<br>
-The first part contains basic information like name, description and company information. In this tab, an Application (client) ID is requested.<br> That corresponds to the ClientID of the bot in [Azure Portal](https://portal.azure.com/).<br>
+To add a bot on Teams, you must access the [developer portal](https://dev.teams.microsoft.com/apps) and create a new app.<br><br>
+The first part contains basic information like name, description and company information. In this tab, an Application (client) ID is requested.<br> That corresponds to the ClientID of the bot in [Azure Portal](https://portal.azure.com/).<br><br>
 The second tab corresponds to the branding of the bot, it will contains its icon and colours for UI components.
 
 
