@@ -64,3 +64,9 @@ When the archive is done, go on the [Teams administration panel](https://admin.t
 Once all those steps are done, go on your Teams organization, into the "Applications" tab and you will find the bot. The last step is to add it to the desired teams and you will be able to interact with it.
 
 ## Step 7 - Interact with the bot
+
+To interact with the bot, there will be some conditions. Firstly, check if it is well added to your team by trying to ping it with @BotName. If it works, you will be able to question him about any subject. 
+
+To do this, you will need to ping the bot and precise a tag in your message (e.g. "Hey @BotName, how to make dependency injection in #csharp ?").
+
+If he has an answer to this question with this tag, he will return it. If it does not have the answer, he will try to ping a qualified speaker with the same tag. If it does not find any response, it will return a default message.
