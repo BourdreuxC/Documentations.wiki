@@ -51,11 +51,67 @@ Each repo has it's own Wiki page that will explain its configurations.
 
 ## Step 5 - Configure the bot
 
+To use a bot in your project, you will need to create 2 main resources on Azure, a QnA maker and a Azure Bot.
+
+### Qna Maker
+
+This resource will allow to create and manage a knowledge base. Once the resource is created, you will see an hyperlink in the 2nd part of the getting started of the overview with text "QnA Maker Portal".
+
+Click on the hyperlink and you will be redirected to [a page allowing you to create a knowledge base](https://www.qnamaker.ai/Create).
+
+In this portal, there will be multiple steps that will allow you to create a knowledge base. If you created a QnA Maker resource in the Azure Portal, you can skip the first step. In the second one, you can search for an existing resource by selecting a tenant and a subscription. The next step is mandatory, just name your knowledge base. The fourth one allows you to populate your knowledge base with some files, that can be useful when you already have a lot of data to add (if not, you can skip this step and manually add some data later). When steps are completed, you can create the knowledge base.
+
+Once its created, you will arrive on a page allowing to edit it. In this one, there must be a cookie bar on the top of the page if it is the first time you use it. Manage them before the following steps because some features of the page are hidden by this bar.
+
+You can now create QnA pairs in your knowledge base that will add default elements allowing you to train your QnA. When those values are entered, you can click on the "Publish" button in the navigation bar and click on the button with the same text. That will trains the QnA and publish it on the QnA Maker Service that you linked to your knowledge base. 
+
+When the service is published, a HTTP request is printed on the interface, get the key written in this line of the postman request (you will need to use it in the next step) :
+`POST /knowledgebases/<key>/generateAnswer`.
+
+You will be able to return on the QnA portal by using the same hyperlink from the Azure resource as before.
+
+To link your QnA maker to the API, you must add the following elements in your Azure KeyVault :
+- QnaMaker_AuthoringKey
+- QnaMaker_AuthoringUrl
+- QnaMaker_KnowledgeBaseKey
+- QnaMaker_AppServiceUrl
+
+You can get the **AuthoringKey** and **AuthoringUrl** from the "Keys and Endpoint" tab of the Azure QnA Maker.
+
+
+The **KnowledgeBaseKey** is the one that you got from the Postman request generated when you published the Qna Maker Service.
+
+
+The **AppServiceUrl** can be retrived from the App Service that has been generated with the QnA Maker is your Azure Resource Group.
+
+The API require those values to work with the QnA Maker, so if there are missing some of them, it will not work correctly.
+
+### Azure Bot
+
+The Azure Bot resource is the bot that will be used in this project.
+
+To create it, fill the mandatory values of the creation form, choose the plan that corresponds to your needs and choose "Single Tenant" type of app. To avoid errors with app registration, select the "Create new Microsoft App ID" option in creation type.
+
+Once the resource is created, you will need to configure it on some points :
+- **Channels :** Select channels that you want to add from the available channels. For example, you can add "Microsoft Teams" channel and select "Microsoft Teams Commercial (most common)" and apply.
+- **Configuration :** Here you will have some information about your bot, you have to enter a "Messaging Endpoint" that corresponds to the bot project endpoint. If it is on a development environment with ngrok or from a test or production environment app service, you can enter its URL and add "/api/messaging" after it.
+
+When the bot is configured, you will need to add some information in your Azure KeyVault :
+- Bot_AppType
+- Bot_AppId
+- Bot_AppPassword
+- Bot_AppTenantId
+
+Values of **AppType**, **AppId** and **AppTenantId** can be found in Azure Bot "Configuration" tab.
+For the **AppPassword**, you can generate it in the generated App Registration "Certificates & secrets" tab in client secrets.
+
 ## Step 6 - Add the bot to Teams
 
 To add a bot on Teams, you will need a manifest. You can find an example [here](https://github.com/BourdreuxC/Documentations/blob/main/manifest.json).
 
 It will contains basic information like name, company, description, icons, but also tabs and bots configuration. A list of permissions of the bot can also be found. This list will be displayed on the bot on Teams so do not forget one.
+
+In bot configuration, enter the bot "Microsoft App ID" that you can find in the Azure Bot resource in "Configuration" tab.
 
 The images have to be stored at the same level as the manifest.json file in a folder. Once the manifest is created and all files are present in a folder, create a ZIP archive that will contain all those files.
 
