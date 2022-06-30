@@ -2,8 +2,11 @@
 
 Since it could be difficult to understand why some ressources may be needed in this project, here we will be presenting all of them with a quick explanation and their usage. All of them are created via the ARM template so you have the possiblity to go and check directly to Azure and see teh products.
 
-So now let's start with the explanations. <br>
-Has it has been presented the solution we worked on is supposed to help with retrieving informations provided on a Office365 teams.
+
+![DATw](https://user-images.githubusercontent.com/53304520/176708992-71cb3dea-b66e-4831-86cb-3d620ca2ac5d.png)
+
+
+
 
 ## QnA Maker
 
