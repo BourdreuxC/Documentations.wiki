@@ -10,4 +10,5 @@ Since it could be difficult to understand why some ressources may be needed in t
 
 ## QnA Maker
 
-If you are unfamiliar with this solution.
+We are using Azure QnA Maker to associate questions with their answers in previously trained model. </br>
+The Cognitive Service allow us to interract with ou ressources through an API. This will allow us to add new elements to our Knowledge base and train then publish on our WebApp hosting our runtime.
